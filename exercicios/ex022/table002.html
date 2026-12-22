@@ -15,6 +15,12 @@
             font-family: arial;
 
         }
+        caption{
+            font-size: 1.5em;
+            font-weight: bold;
+            padding: 10px;
+            background-color: lightgray;
+        }
         img{
             width: 20px;
             margin: auto;
@@ -60,12 +66,13 @@
                 
 -->
 <table>
+    <caption>População das Unidades federativas</caption>
     <thead>
         <tr>
-            <th>Estado</th>
-            <th>População</th>
-            <th>% do Total (2026)</th>
-            <th>País comparável (habitantes)</th>
+            <th scope="col">Estado</th>
+            <th scope="col">População</th>
+            <th scope="col">% do Total (2026)</th>
+            <th scope="col">País comparável (habitantes)</th>
         </tr>
     </thead>
     <tbody>
@@ -207,7 +214,7 @@
     </tbody>
     <tfoot>
         <tr>
-            <th>Total de habitantes</th>
+            <th scope="row">Total de habitantes</th>
             <td>214 211 951</td>
             <td>100%</td>
         </tr>
